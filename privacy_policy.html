@@ -1,0 +1,97 @@
+<!-- privacy_policy.html -->
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: November 21, 2025</p>
+
+
+<section>
+<h2>Overview</h2>
+<p>AI Shortlist Comparator (the "Extension") is designed to help users collect and compare items from web pages. The Extension extracts only visible page information (title, price, short description) when a user elects to add a page to a shortlist. The Extension is intentionally privacy-first: it stores data locally on your device and does not transmit user data to any external servers.</p>
+</section>
+
+
+<section>
+<h2>Data Collected</h2>
+<p>The Extension collects and stores the following user-provided or page-derived information in the browser's local storage (<code>chrome.storage.local</code>):</p>
+<ul>
+<li>Custom category metadata (name, emoji/icon).</li>
+<li>Shortlist items: title, URL, price (if present on page), short description, and timestamp.</li>
+<li>Pinned default category and extension ON/OFF state.</li>
+</ul>
+<p>No other system-level or personal identifiers are collected (for example: device identifiers, cookies from other sites, or browsing history beyond the current page while actively extracting).</p>
+</section>
+
+
+<section>
+<h2>How Data Is Used</h2>
+<p>Data saved in <code>chrome.storage.local</code> is used solely to:</p>
+<ul>
+<li>Render categories and shortlist items within the extension UI.</li>
+<li>Open the comparison page with selected items.</li>
+<li>Persist a user's preference for a pinned default category and extension state.</li>
+</ul>
+</section>
+
+
+<section>
+<h2>No Remote Transmission</h2>
+<p>The Extension does not send data to any external servers, analytics providers, or 3rd parties. All processing and extraction occur locally in the browser using content scripts and the extension service worker.</p>
+</section>
+
+
+<section>
+<h2>Permissions and Why They Are Required</h2>
+<ul>
+<li><strong>storage</strong>: Persist your categories and shortlist locally on your device.</li>
+<li><strong>activeTab</strong>: Allow the extension to access the current page only when you click Add to Shortlist.</li>
+<li><strong>scripting</strong>: Inject extraction logic into the active tab to read visible elements (title, price, description) safely and only on-demand.</li>
+<li><strong>tabs</strong>: Open comparison pages and communicate between extension components.</li>
+<li><strong>host permissions (http/https)</strong>: The extension requests broad host patterns to allow the floating button and extraction to work on most websites; no cross-site tracking or requests occur.</li>
+</ul>
+</section>
+
+
+<section>
+<h2>User Control</h2>
+<p>You control everything the Extension stores. You can:</p>
+<ul>
+<li>Delete individual items or clear a category completely.</li>
+<li>Disable the extension via the toggle (the floating button will be hidden).</li>
+<li>Remove the extension at any time from Chrome > Extensions.</li>
+</ul>
+</section>
+
+
+<section>
+<h2>Third-Party Services</h2>
+<p>This Extension does not integrate with or send data to third-party services. If this changes in future updates, the privacy policy will be updated and users will be informed in the release notes and via the extension listing.</p>
+</section>
+
+
+<section>
+<h2>Security</h2>
+<p>Data is stored on the user's device using Chrome's extension storage APIs. Standard Chrome sandboxing and extension security models apply. We recommend users keep Chrome updated to benefit from the latest security patches.</p>
+</section>
+
+
+<section>
+<h2>Contact & Support</h2>
+<p>If you have any questions, data requests, or privacy concerns, please contact the support team:</p>
+<p><strong>Email:</strong> <a href="mailto:Sujith8115@gmail.com">Sujith8115@gmail.com</a></p>
+<p>Please allow up to 7 business days for a response. For urgent security concerns, include "Security" in the subject line.</p>
+</section>
+
+
+<section>
+<h2>Changes to this Policy</h2>
+<p>We may update this policy periodically. The "Last updated" date at the top will be changed to reflect any updates. Significant changes will be noted in the extension release notes.</p>
+</section>
+
+
+<footer style="margin-top:18px;color:#475569">AI Shortlist Comparator — Support: <a href="mailto:Sujith8115@gmail.com">Sujith8115@gmail.com</a></footer>
+</div>
+</body>
+</html>
