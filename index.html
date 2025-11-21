@@ -1,0 +1,67 @@
+<!-- index.html -->
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<img src="/icons/icon128.png" alt="AI Shortlist Comparator" width="56" height="56" style="border-radius:10px;"/>
+<div>
+<h1>AI Shortlist Comparator</h1>
+<p class="lead">Save items from any webpage to organised categories, build shortlists of up to five items and compare them side-by-side. Fast, local-only, and designed for decision making.</p>
+</div>
+</header>
+
+
+<div class="section grid">
+<div>
+<div class="card">
+<h3>How it works</h3>
+<ol>
+<li>Create categories that match your workflow (e.g., Shopping, Travel, Houses).</li>
+<li>Click the floating <strong>Add to Shortlist</strong> button on any page to save page title, URL, price and a short description.</li>
+<li>Open the comparison page to view up to 5 items and decide quickly.</li>
+</ol>
+<p class="muted">All extraction runs locally in your browser. Nothing is sent to external servers.</p>
+</div>
+
+
+<div class="card section">
+<h3>Quick links</h3>
+<p><a class="button" href="/mnt/data/manifest.json">Download manifest.json</a> — packaged extension manifest.</p>
+<p style="margin-top:8px;"><a class="button" href="privacy_policy.html">Privacy Policy</a></p>
+</div>
+
+
+<div class="card section">
+<h3>Support</h3>
+<p class="muted">For help, questions, or customisation requests contact:</p>
+<p><strong>Email:</strong> <a href="mailto:Sujith8115@gmail.com">Sujith8115@gmail.com</a></p>
+</div>
+</div>
+
+
+<aside>
+<div class="card">
+<h4>Technical notes</h4>
+<ul class="muted">
+<li>Uses Chrome Extension MV3 APIs: <code>storage</code>, <code>activeTab</code>, <code>scripting</code>, and <code>tabs</code>.</li>
+<li>Local data stored via <code>chrome.storage.local</code> — stored on the device only.</li>
+<li>Floating button and extraction logic are injected only when the extension is active.</li>
+</ul>
+</div>
+
+
+<div class="card section">
+<h4>Packaging</h4>
+<p class="muted">Include the app icons directory at <code>/icons/</code> when you upload to the Chrome Web Store. The extension will load the packaged manifest and scripts at runtime.</p>
+</div>
+</aside>
+</div>
+
+
+<footer>
+<p>AI Shortlist Comparator — built to simplify choices. Support: <a href="mailto:Sujith8115@gmail.com">Sujith8115@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>
